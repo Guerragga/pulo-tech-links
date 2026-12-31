@@ -9,9 +9,13 @@
 </p>
 
 <p align="center">
+  <a href="https://pulo-tech-links-production.up.railway.app/"><b>Ver a página no ar →</b></a>
+</p>
+
+<p align="center">
   <img alt="HTML, CSS e JavaScript puros" src="https://img.shields.io/badge/HTML%20%C2%B7%20CSS%20%C2%B7%20JS-puros-1C1410?labelColor=FF7A2F">
   <img alt="Nenhuma dependência" src="https://img.shields.io/badge/depend%C3%AAncias-0-1C1410?labelColor=FF7A2F">
-  <img alt="Lighthouse: desempenho 100" src="https://img.shields.io/badge/desempenho-100-1C1410?labelColor=FF7A2F">
+  <img alt="Lighthouse: desempenho 96 no celular e 100 no computador" src="https://img.shields.io/badge/desempenho-96%20a%20100-1C1410?labelColor=FF7A2F">
   <img alt="Lighthouse: acessibilidade 100" src="https://img.shields.io/badge/acessibilidade-100-1C1410?labelColor=FF7A2F">
 </p>
 
@@ -41,14 +45,15 @@ Vídeos em alta: [computador](docs/demo-computador.mp4) · [celular](docs/demo-c
 
 ## Resultados
 
-Medidos com o Lighthouse na versão local, em 31/12/2026.
+Medidos com o Lighthouse na página publicada, em 31/12/2026. O desempenho varia um pouco a cada medição.
 
 | | Celular | Computador |
 |---|:---:|:---:|
-| Desempenho | **100** | **100** |
+| Desempenho | **96** | **100** |
 | Acessibilidade | **100** | **100** |
+| Boas práticas | **100** | **100** |
 | SEO | **100** | **100** |
-| Conteúdo principal visível | 1,5 s | 0,4 s |
+| Conteúdo principal visível | 2,3 s | 0,6 s |
 | Mudança de layout (CLS) | 0 | 0 |
 
 Também passou sem falhas no axe-core, em 22 tamanhos de tela sem rolagem e com zoom de até 400%.
@@ -69,6 +74,8 @@ Também passou sem falhas no axe-core, em 22 tamanhos de tela sem rolagem e com 
 ├── index.html             a página, onde se edita
 ├── og.png                 imagem ao compartilhar o link
 ├── apple-touch-icon.png   ícone na tela inicial do iPhone
+├── robots.txt             orientação para os buscadores
+├── sitemap.xml            endereço da página para os buscadores
 ├── preparar.py            monta a pasta publicar
 ├── publicar/              o que vai para o ar (gerada, não editar)
 └── docs/                  imagens e vídeos deste README
@@ -86,7 +93,15 @@ python preparar.py
 
 ## Publicação
 
-O conteúdo de `publicar/` pode ir para qualquer hospedagem de arquivos estáticos. As proteções dependem de a hospedagem ler o arquivo `_headers`, como fazem o Railway e o Cloudflare Pages.
+A página está no Railway, como **Website** (arquivos estáticos). Para enviar uma versão nova, com a [CLI do Railway](https://docs.railway.com/guides/cli) conectada ao projeto:
+
+```bash
+python preparar.py
+cd publicar
+railway up --website
+```
+
+Em outra hospedagem, confira se ela lê o arquivo `_headers`: é dele que vêm as proteções.
 
 ## Direitos
 

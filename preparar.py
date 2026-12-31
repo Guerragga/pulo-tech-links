@@ -18,7 +18,7 @@ def hashes(tag):
 
 csp = (
     f"default-src 'none'; script-src {hashes('script')}; style-src {hashes('style')}; "
-    "font-src data:; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    "font-src data:; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 )
 cabecalhos = f"""/*
   Content-Security-Policy: {csp}
@@ -31,7 +31,7 @@ cabecalhos = f"""/*
 assert max(map(len, cabecalhos.splitlines())) < 2000
 
 saida.mkdir(exist_ok=True)
-for nome in ("index.html", "og.png", "apple-touch-icon.png"):
+for nome in ("index.html", "og.png", "apple-touch-icon.png", "robots.txt", "sitemap.xml"):
     shutil.copyfile(aqui / nome, saida / nome)
 (saida / "_headers").write_text(cabecalhos, encoding="utf-8", newline="\n")
 print("Pronto:", ", ".join(sorted(p.name for p in saida.iterdir())))
