@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pulo-tech-links-production.up.railway.app/"><b>Ver a página no ar →</b></a>
+  <a href="https://links.pulotech.com.br/"><b>links.pulotech.com.br →</b></a>
 </p>
 
 <p align="center">
