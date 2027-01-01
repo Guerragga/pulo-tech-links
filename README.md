@@ -28,7 +28,7 @@
 <table>
   <tr>
     <td width="34%"><img src="docs/demo-celular.gif" alt="No celular, a lista de assuntos abre por cima da página e fecha com um toque"></td>
-    <td width="33%"><img src="docs/celular.png" alt="Tela inicial no celular, com os botões de WhatsApp, e-mail e Instagram"></td>
+    <td width="33%"><img src="docs/celular.png" alt="Tela inicial no celular, com os botões de WhatsApp, e-mail, Instagram e Facebook"></td>
     <td width="33%"><img src="docs/celular-assuntos.png" alt="Lista de assuntos do WhatsApp aberta no celular"></td>
   </tr>
 </table>
@@ -56,7 +56,7 @@ Medidos com o Lighthouse na página publicada, em 31/12/2026. O desempenho varia
 | Conteúdo principal visível | 2,3 s | 0,6 s |
 | Mudança de layout (CLS) | 0 | 0 |
 
-Também passou sem falhas no axe-core, em 22 tamanhos de tela sem rolagem e com zoom de até 400%.
+Também passou sem falhas no axe-core, em 330 tamanhos de tela sem rolagem nem palavra quebrada e com zoom de até 400%.
 
 ## Como foi feita
 
@@ -113,5 +113,5 @@ As fontes [Outfit](https://fonts.google.com/specimen/Outfit) e [Manrope](https:/
 
 <p align="center">
   <b>Pulo Tech</b> · Recife e Região Metropolitana<br>
-  <a href="https://wa.me/5581991065246?text=Ol%C3%A1!%20Vim%20pelo%20GitHub%20da%20Pulo%20Tech.">WhatsApp</a> · <a href="https://www.instagram.com/pulo_tech/">Instagram</a> · <a href="mailto:administrativo@pulotech.com.br">E-mail</a>
+  <a href="https://wa.me/5581991065246?text=Ol%C3%A1!%20Vim%20pelo%20GitHub%20da%20Pulo%20Tech.">WhatsApp</a> · <a href="https://www.instagram.com/pulo_tech/">Instagram</a> · <a href="https://www.facebook.com/pulotech">Facebook</a> · <a href="mailto:administrativo@pulotech.com.br">E-mail</a>
 </p>
